@@ -1,4 +1,5 @@
 # PATCH-GATE
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24621477.svg)](https://doi.org/10.5281/zenodo.24621477)
 
 ### Risk-adaptive verification of AI-generated software changes
 
