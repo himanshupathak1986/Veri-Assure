@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use PATCH-GATE, please cite the software using the metadata below."
+type: software
+title: "PATCH-GATE"
+version: "v1.0.0"
+date-released: "2026-11-28"
+authors:
+  - family-names: Pathak
+    given-names: Himanshu
+    orcid: "https://orcid.org/0009-0009-8010-6924"
+doi: "10.5281/zenodo.24621477"
+repository-code: "https://github.com/himanshupathak1986/patch-gate-framework"
+references:
+  - type: conference-paper
+    title: "PATCH GATE: A Risk Adaptive Verification Framework for Quality and Security of AI Generated Software Changes"
+    authors:
+      - family-names: Pathak
+        given-names: Himanshu
+        orcid: "https://orcid.org/0009-0009-8010-6924"
+      - family-names: Hardasani
+        given-names: Swati
+      - family-names: Kaur
+        given-names: Jagbir
+      - family-names: Upadhyay
+        given-names: Akanksha
+    conference:
+      name: "International Conference on Secure Quantum Intelligence & Trusted Systems (IC-SQITS 2026)"
+      location: "The University of Texas at San Antonio, Downtown Campus"
+      city: "San Antonio"
+      region: "Texas"
+      country: "US"
+      date-start: "2026-12-10"
+      date-end: "2026-12-11"
+      website: "https://www.ic-sqits.net/"
+    status: in-press
+    notes: "Accepted for the conference proceedings. Publication expected in February 2027."
