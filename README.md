@@ -1,9 +1,13 @@
 # PATCH-GATE
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24621477.svg)](https://doi.org/10.5281/zenodo.24621477)
 
-### Risk-adaptive verification of AI-generated software changes
+## Conference acceptance
 
-**Research prototype · Version 0.1.1 · Python 3.11+ · Local execution**
+The PATCH-GATE paper was accepted at the [International Conference on Secure Quantum Intelligence & Trusted Systems (IC-SQITS 2026)](https://www.ic-sqits.net/), scheduled for December 10–11, 2026, at the University of Texas at San Antonio in San Antonio, Texas, United States. Publication in the conference proceedings is expected in February 2027.
+
+## Risk-adaptive verification of AI-generated software changes
+
+**Research Contributions · Version 0.1.1 · Python 3.11+ · Local execution**
 
 PATCH-GATE explores how software teams can decide **where to spend additional verification effort on an AI-generated change**. It combines patch context, before-and-after static analysis, and explicit evidence gaps into a reviewable report.
 
