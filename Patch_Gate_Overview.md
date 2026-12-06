@@ -2,7 +2,7 @@
 
 
 PATCH-GATE is a research framework with a working Python implementation that helps reviewers decide which checks to run on AI-generated code changes. A patch is a set of edits that shows which lines are added, removed, or changed. For example, a patch can fix a login bug and pass the existing tests while leaving a password written directly in the source code.
-## Research cCntribution
+## Research Contribution
 
 PATCH-GATE combines three steps so reviewers can trace what was checked, what changed, and where the evidence is incomplete.
 
