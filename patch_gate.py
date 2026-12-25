@@ -1,4 +1,4 @@
-"""Run the PATCH-GATE pilot. See docs/PATCH_GATE_PILOT.md."""
+"""Run the PATCH-GATE pilot. See docs/USAGE.md."""
 
 from pilot.cli import main
 

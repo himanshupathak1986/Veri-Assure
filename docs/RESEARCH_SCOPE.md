@@ -19,7 +19,7 @@ The tool's security-sensitive context matching is syntactic. It is not a calibra
 5. Measurements of problems caught/missed, false alarms, operational failures, checking cost and uncertainty.
 6. Separate measurement of human review time if claiming reviewer-effort savings.
 
-Keep imported datasets and empirical experiments explicitly versioned and attributable. Do not present synthetic scanner results as new findings about real AI-generated patches. The current source distribution makes no dataset-prevalence or immigration-eligibility claims.
+Keep imported datasets and empirical experiments explicitly versioned and attributable. Do not present synthetic scanner results as new findings about real AI-generated patches. The current source distribution makes no dataset-prevalence claims.
 
 ## Planned framework components
 

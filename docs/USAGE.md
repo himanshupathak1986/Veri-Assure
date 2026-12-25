@@ -9,7 +9,7 @@ This standalone project includes only its prototype implementation, examples, te
 The local `.venv` already contains the pilot dependencies. Python 3.11+ and Git are required. To set up a fresh environment, install `requirements-pilot.txt` in a virtual environment using free PyPI packages. These dependencies are separate from the legacy research requirements.
 
 ```sh
-cd /Volumes/C/patch-gate-framework
+cd /path/to/patch-gate-framework
 .venv/bin/python patch_gate.py \
   --repo /path/to/local/repository \
   --patch /path/to/change.diff \

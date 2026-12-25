@@ -195,6 +195,26 @@ def test_git_base_uses_commit_without_resetting_dirty_checkout(tmp_path):
     assert git("status", "--porcelain") == status_before
 
 
+def test_base_directory_nested_inside_git_repository(tmp_path):
+    subprocess.run(["git", "init", "-q"], cwd=tmp_path, check=True)
+    base, patch, original = setup_patch(tmp_path, "x = 1\n", "x = 2\n")
+    with materialize(base, patch.read_bytes()) as (files, provenance):
+        assert provenance["all_changed_paths"] == ["a.py"]
+        assert files[0].before == "x = 1\n"
+        assert files[0].after == "x = 2\n"
+    assert original.read_text() == "x = 1\n"
+
+
+def test_temporary_directory_inside_git_repository(tmp_path, monkeypatch):
+    subprocess.run(["git", "init", "-q"], cwd=tmp_path, check=True)
+    scratch = tmp_path / "scratch"
+    scratch.mkdir()
+    monkeypatch.setattr("pilot.snapshots.tempfile.tempdir", str(scratch))
+    base, patch, _ = setup_patch(tmp_path, "x = 1\n", "x = 2\n")
+    with materialize(base, patch.read_bytes()) as (files, _):
+        assert files[0].after == "x = 2\n"
+
+
 def test_invalid_patch_generates_failure_report(tmp_path):
     base = tmp_path / "base"
     base.mkdir()

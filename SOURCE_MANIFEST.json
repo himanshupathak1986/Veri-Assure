@@ -2,8 +2,8 @@
   ".gitignore": "b110bc1f2a0e8602c59479691b6266bab5b0ffd53a257b83435ef259eb3ccbf8",
   "README.md": "fcbc6dacd783db9823e35d20f8a04a1ee4ed380a87f573a24db8c6d4e2d642d5",
   "docs/METRICS_AND_EQUATIONS.md": "66da7e8bf89d5e2eb3fd409e8f861002a907d7ee29007cff7ba0cf71023f38ac",
-  "docs/RESEARCH_SCOPE.md": "94d89c8a56abe5a36aa0c1a8c9f2705b96bd51195f97da3917e7c961458d6cc6",
-  "docs/USAGE.md": "118b097438be82f7a933902c4de4e70ef4f8d3011486bb8bd13fa5f5a0b2e852",
+  "docs/RESEARCH_SCOPE.md": "607be4a70afd5ae1e214b69c03831359070b35fed4b88a2f779ea4c09d861f79",
+  "docs/USAGE.md": "65026a262343e4b76a981c0d4cfdfa044263451b759486f2ae7f22768b677ec6",
   "docs/assets/data/demo_snapshot.json": "dcffa1df785d3c5c6a39c1edd074435b543b2b5f914f4dfaf7ce8f69ecd0873c",
   "docs/assets/data/public_patch_accounting.csv": "0b4a11b0163eba26aab8b2c6f6e4c5ff4e3e562196cb44890427e7136ba54aa6",
   "docs/assets/data/public_patch_cohort.json": "600cbc830ea72fc8538cd9c9fb4563b019823e1c408a3f1ce58276b81cb4b54a",
@@ -49,13 +49,13 @@
   "paper/tables/public_patch_per_case.csv": "411cd5791d9b05764bd0a9c8f88855d998675242b78d0716f47ad42bda991959",
   "paper/tables/public_patch_summary.csv": "67e043c598b5e4805c714d4cc090d37b568da906b718942564f5826dd8c06740",
   "paper/tables/timing.md": "ad3d29efbcb198a24e595828e2facc6e7694bfae34739aec6a53c306eff862e5",
-  "patch_gate.py": "58ca05a70ff2b3df4b8cc14dc06d96105bfe0e72411c44bbe65811756633ed85",
+  "patch_gate.py": "596a2b165cd1d788e5d8e051fea560d321493e04853578c25ca1a885ae7358b7",
   "pilot/__init__.py": "d2e7b2ed8118c146e2fb7504ae97cdf790d97bdbe286bbf5a4d730c2298f17ec",
   "pilot/checks.py": "85d3fae0e9733207b86faa4f197b7a0816878961c9cf47565434d519d52af298",
   "pilot/cli.py": "bf28e11f56a3460869e2044667d55f53db628c765c89b942a0736846a9f06943",
   "pilot/demo.py": "6bb53a3dec2d5ed185529f8c2e44b0b1b872a1abb41599fbac0b2d006a0b07c9",
   "pilot/report.py": "34c7845dc2fa0c98c750afefc6b5adf891489bc480749465e4fc5cabd803acc4",
-  "pilot/snapshots.py": "359d6a4fbc8571361cbd53af19d8540f2d5d33ee233af3abf7e659128bc1b1ce",
+  "pilot/snapshots.py": "ee6f55ef3218db32891a88655d50d5f7eb24f0cff4eb2445e41935d8c0a53662",
   "requirements-docs-lock.txt": "46c3955119997dbb1b2eaee5731e38c3df64426aff51ba38fcf89817fdc884f4",
   "requirements-docs.txt": "7a2e399678f7bff3d2ffca4146da40bc8b9ed8da629100aab6878b23b95c3216",
   "requirements-lock.txt": "8dd000962a00225ea875715cc241593fefc6be3aeb340052e5b3e3beb4f4fcd6",
@@ -64,5 +64,5 @@
   "scripts/build_public_pilot_results.py": "5d14fb88754941453207868962aeb1165dbb6c457b788c27989b94a049014a81",
   "scripts/build_readme_figures.py": "abc317ffecebb7b6ceef3b93c683f07666fd3a142fd31e58d2d8f54931df3e36",
   "tests/test_experiments.py": "bbf7a8ee7af9c071ddb627f1f4d6e9397f07fc5b27da376fcdaad0609b16a075",
-  "tests/test_pilot.py": "1abe173aaf071ca79786b47cd9d7decd68e171d8ee3066c3d575d2bc4be0f0ec"
+  "tests/test_pilot.py": "c47ebcd22cd3b29a8adf4d04d87539cc296707a2bceede962ba3335949c944ec"
 }

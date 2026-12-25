@@ -29,7 +29,12 @@ def digest(data: bytes) -> str:
 
 
 def git(
-    args: list[str], *, cwd: Path, data: bytes | None = None, timeout: float = 30
+    args: list[str],
+    *,
+    cwd: Path,
+    data: bytes | None = None,
+    timeout: float = 30,
+    ignore_enclosing_repo: bool = False,
 ) -> subprocess.CompletedProcess:
     git_executable = shutil.which("git")
     if not git_executable:
@@ -47,6 +52,10 @@ def git(
         GIT_LITERAL_PATHSPECS="1",
         GIT_TERMINAL_PROMPT="0",
     )
+    if ignore_enclosing_repo:
+        # Inside a subdirectory of a repository, git apply silently skips paths that
+        # are not under that subdirectory. Stop Git from discovering the parent repo.
+        env["GIT_CEILING_DIRECTORIES"] = str(cwd.resolve().parent)
     try:
         return subprocess.run(
             [
@@ -100,7 +109,12 @@ def patch_paths(patch: bytes, cwd: Path) -> list[str]:
         raise PatchError(
             "Renames, copies, binary changes, symlinks and submodules are unsupported; split these from the text patch."
         )
-    stat = git(["apply", "--numstat", "-z", "-"], cwd=cwd, data=patch)
+    stat = git(
+        ["apply", "--numstat", "-z", "-"],
+        cwd=cwd,
+        data=patch,
+        ignore_enclosing_repo=True,
+    )
     if stat.returncode:
         raise PatchError(
             "Invalid unified diff: " + stat.stderr.decode(errors="replace")[:1000]
@@ -240,7 +254,12 @@ def materialize(repo: Path, patch: bytes, base: str = "worktree"):
                 target = work / path
                 target.parent.mkdir(parents=True, exist_ok=True)
                 target.write_bytes(source)
-        applied = git(["apply", "--whitespace=nowarn", "-"], cwd=work, data=patch)
+        applied = git(
+            ["apply", "--whitespace=nowarn", "-"],
+            cwd=work,
+            data=patch,
+            ignore_enclosing_repo=True,
+        )
         if applied.returncode:
             raise PatchError(
                 "Patch does not apply to this base: "
